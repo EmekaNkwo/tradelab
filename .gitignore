@@ -47,3 +47,7 @@ coverage/
 # device smoke-test output
 artifacts/
 e2e-artifacts/
+
+.claude
+
+AGENTS.md
